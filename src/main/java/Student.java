@@ -31,6 +31,7 @@ public class Student {
    */
   public void addResult(String teachingUnitName, Grade grade){
     // TODO : add code
+    results.add(new TeachingUnitResult(teachingUnitName, grade))
   }
 
   /**
@@ -41,6 +42,7 @@ public class Student {
   public String toString() {
     // TODO : change code
     return null;
+    return this.firstName + " " + this.lastName;
   }
 
 
@@ -52,6 +54,11 @@ public class Student {
   public List<Grade> getGrades(){
     // TODO : change code
     return null;
+    List<Grade> grades = new ArrayList<>();
+    for (TeachingUnitResult result : results) {
+      grades.add(result.getGrade());
+    }
+    return grades
   }
 
   /**

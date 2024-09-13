@@ -29,7 +29,7 @@ public class Grade {
 
   public double getValue() {
     // TODO : change code
-    return 0.;
+    return this.value;
   }
 
   /**
@@ -39,7 +39,7 @@ public class Grade {
   @Override
   public String toString() {
     // TODO : change code
-    return null;
+    return this.value + "/" + MAXIMUM_GRADE;
   }
 
   /**
@@ -49,11 +49,16 @@ public class Grade {
    * @param grades a list of grades
    * @return a grade corresponding to the mean of grade in {@code grades}
    */
-  public static Grade averageGrade(List<Grade> grades){
+  public static Grade averageGrade(List<Grade> grades) {
     // TODO : change code
-    return null;
+    int sum = 0;
+    float moyenne = 0;
+    for (Grade grade : grades) {
+      sum += grade.getValue();
+    }
+    moyenne += sum / grades.size();
+    return new Grade(moyenne);
   }
-
   /**
    * Determines whether two grades are equal. Two instances of Grade are equal if the values
    * of their {@code value} member field are the same.

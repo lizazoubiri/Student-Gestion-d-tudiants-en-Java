@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="TestStudent" tests="6" skipped="0" failures="4" errors="0" timestamp="2024-09-13T12:50:56" hostname="V-PP-47-054" time="0.015">
+<testsuite name="TestStudent" tests="6" skipped="0" failures="4" errors="0" timestamp="2024-09-13T14:22:02" hostname="V-PP-47-054" time="0.034">
   <properties/>
-  <testcase name="testPrintResults()" classname="TestStudent" time="0.009">
+  <testcase name="testPrintResults()" classname="TestStudent" time="0.005">
     <failure message="org.opentest4j.AssertionFailedError: &#10;expected: &#10;  &quot;John Woo&#10;  Programmation 2 : 20.0/20&#10;  Structures discrètes : 20.0/20&#10;  Note moyenne : 20.0/20&#10;  &quot;&#10; but was: &#10;  &quot;&quot;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
 expected: 
   &quot;John Woo
@@ -101,9 +101,9 @@ expected:
 	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
 </failure>
   </testcase>
-  <testcase name="testGetAverageGrade()" classname="TestStudent" time="0.001">
-    <failure message="org.opentest4j.AssertionFailedError: &#10;expected: &quot;null (Grade@4c5ae43b)&quot;&#10; but was: null" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
-expected: &quot;null (Grade@4c5ae43b)&quot;
+  <testcase name="testGetAverageGrade()" classname="TestStudent" time="0.012">
+    <failure message="org.opentest4j.AssertionFailedError: &#10;expected: 20.0/20&#10; but was: null" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
+expected: 20.0/20
  but was: null
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
@@ -289,10 +289,10 @@ expected: &quot;Jean-Michel Bruitage&quot;
 	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
 </failure>
   </testcase>
-  <testcase name="testHashCode()" classname="TestStudent" time="0.001"/>
-  <testcase name="testGetGrades()" classname="TestStudent" time="0.001">
-    <failure message="org.opentest4j.AssertionFailedError: &#10;expected: [null, null]&#10; but was: null" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
-expected: [null, null]
+  <testcase name="testHashCode()" classname="TestStudent" time="0.007"/>
+  <testcase name="testGetGrades()" classname="TestStudent" time="0.003">
+    <failure message="org.opentest4j.AssertionFailedError: &#10;expected: [20.0/20, 20.0/20]&#10; but was: null" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: 
+expected: [20.0/20, 20.0/20]
  but was: null
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
@@ -384,7 +384,7 @@ expected: [null, null]
 	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
 </failure>
   </testcase>
-  <testcase name="testEquals()" classname="TestStudent" time="0.0"/>
+  <testcase name="testEquals()" classname="TestStudent" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

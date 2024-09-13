@@ -27,7 +27,7 @@ public class TeachingUnitResult {
    */
   public Grade getGrade() {
     // TODO : change code
-    return null;
+    return this.grade;
   }
 
   /**
@@ -37,7 +37,7 @@ public class TeachingUnitResult {
   @Override
   public String toString() {
     // TODO : change code
-    return null;
+    return this.teachingUnitName + " : " + this.grade.toString();
   }
 
 
